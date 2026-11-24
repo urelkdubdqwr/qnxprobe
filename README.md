@@ -6,6 +6,10 @@ compiler, no QNX SDK required.
 
 ## Install / run
 
+**Environment:** QNX version scanned — 8.0. Target — host dev machine (no QNX
+target board or QEMU; the scanner reads QNX 8.0 / embedded C sources). Toolchain —
+CPython 3.11+ (stdlib only; `pytest` sole dev dependency).
+
 ```sh
 pip install -r requirements.txt      # pytest, for the tests only
 python -m qnxprobe <dir>             # human-readable report
